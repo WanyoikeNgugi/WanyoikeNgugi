@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" role="img" aria-label="James Ngugi, Data and AI Engineer, Business Intelligence Developer">
+<style>
+.d{opacity:0;animation:f 5s linear infinite}
+@keyframes f{0%{offset-distance:0%;opacity:0}10%{opacity:1}90%{opacity:1}100%{offset-distance:100%;opacity:0}}
+.b{transform-box:fill-box;transform-origin:bottom;animation:g 1.4s ease-out both}
+@keyframes g{from{transform:scaleY(0)}}
+.p0{offset-path:path("M660 70C820 70 820 155 890 155");animation-delay:0.0s}
+.p1{offset-path:path("M705 118C820 118 820 155 890 155");animation-delay:-0.5s}
+.p2{offset-path:path("M640 150C820 150 820 155 890 155");animation-delay:-1.0s}
+.p3{offset-path:path("M735 62C820 62 820 155 890 155");animation-delay:-1.5s}
+.p4{offset-path:path("M690 190C820 190 820 155 890 155");animation-delay:-2.0s}
+.p5{offset-path:path("M645 232C820 232 820 155 890 155");animation-delay:-2.5s}
+.p6{offset-path:path("M742 160C820 160 820 155 890 155");animation-delay:-3.0s}
+.p7{offset-path:path("M715 246C820 246 820 155 890 155");animation-delay:-3.5s}
+.p8{offset-path:path("M765 214C820 214 820 155 890 155");animation-delay:-4.0s}
+.p9{offset-path:path("M770 110C820 110 820 155 890 155");animation-delay:-4.5s}
+@media (prefers-reduced-motion:reduce){.d,.b{animation:none}}
+</style>
+<rect width="1200" height="310" rx="18" fill="#0C1626"/>
+<path d="M660 70C820 70 820 155 890 155" fill="none" stroke="#2B4365" stroke-width="1.5"/>
+<circle cx="660" cy="70" r="5" fill="#6FA8FF"/>
+<path d="M705 118C820 118 820 155 890 155" fill="none" stroke="#2B4365" stroke-width="1.5"/>
+<circle cx="705" cy="118" r="5" fill="#6FA8FF"/>
+<path d="M640 150C820 150 820 155 890 155" fill="none" stroke="#2B4365" stroke-width="1.5"/>
+<circle cx="640" cy="150" r="5" fill="#6FA8FF"/>
+<path d="M735 62C820 62 820 155 890 155" fill="none" stroke="#2B4365" stroke-width="1.5"/>
+<circle cx="735" cy="62" r="5" fill="#6FA8FF"/>
+<path d="M690 190C820 190 820 155 890 155" fill="none" stroke="#2B4365" stroke-width="1.5"/>
+<circle cx="690" cy="190" r="5" fill="#6FA8FF"/>
+<path d="M645 232C820 232 820 155 890 155" fill="none" stroke="#2B4365" stroke-width="1.5"/>
+<circle cx="645" cy="232" r="5" fill="#6FA8FF"/>
+<path d="M742 160C820 160 820 155 890 155" fill="none" stroke="#2B4365" stroke-width="1.5"/>
+<circle cx="742" cy="160" r="5" fill="#6FA8FF"/>
+<path d="M715 246C820 246 820 155 890 155" fill="none" stroke="#2B4365" stroke-width="1.5"/>
+<circle cx="715" cy="246" r="5" fill="#6FA8FF"/>
+<path d="M765 214C820 214 820 155 890 155" fill="none" stroke="#2B4365" stroke-width="1.5"/>
+<circle cx="765" cy="214" r="5" fill="#6FA8FF"/>
+<path d="M770 110C820 110 820 155 890 155" fill="none" stroke="#2B4365" stroke-width="1.5"/>
+<circle cx="770" cy="110" r="5" fill="#6FA8FF"/>
+<circle class="d p0" r="4" fill="#FFC05C"/>
+<circle class="d p1" r="4" fill="#FFC05C"/>
+<circle class="d p2" r="4" fill="#FFC05C"/>
+<circle class="d p3" r="4" fill="#FFC05C"/>
+<circle class="d p4" r="4" fill="#FFC05C"/>
+<circle class="d p5" r="4" fill="#FFC05C"/>
+<circle class="d p6" r="4" fill="#FFC05C"/>
+<circle class="d p7" r="4" fill="#FFC05C"/>
+<circle class="d p8" r="4" fill="#FFC05C"/>
+<circle class="d p9" r="4" fill="#FFC05C"/>
+<path d="M930 155H985" stroke="#FFC05C" stroke-width="2.5"/>
+<path d="M880 122v66c0 9 12 15 27 15s27-6 27-15v-66" fill="#16283F" stroke="#6FA8FF" stroke-width="2.5"/><ellipse cx="907" cy="122" rx="27" ry="13" fill="#1E3757" stroke="#6FA8FF" stroke-width="2.5"/><path d="M880 155c0 9 12 15 27 15s27-6 27-15" fill="none" stroke="#6FA8FF" stroke-width="2.5"/>
+<rect class="b" style="animation-delay:0.00s" x="995" y="180" width="22" height="44" rx="3" fill="#6FA8FF"/>
+<rect class="b" style="animation-delay:0.15s" x="1027" y="154" width="22" height="70" rx="3" fill="#6FA8FF"/>
+<rect class="b" style="animation-delay:0.30s" x="1059" y="162" width="22" height="62" rx="3" fill="#6FA8FF"/>
+<rect class="b" style="animation-delay:0.45s" x="1091" y="120" width="22" height="104" rx="3" fill="#6FA8FF"/>
+<rect class="b" style="animation-delay:0.60s" x="1123" y="86" width="22" height="138" rx="3" fill="#FFC05C"/>
+<path d="M988 226H1152" stroke="#2B4365" stroke-width="2"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><text x="56" y="138" font-size="74" font-weight="700" fill="#fff">James Ngugi</text><text x="58" y="192" font-size="32" font-weight="600" fill="#FFC05C">Data and AI Engineer</text><text x="58" y="234" font-size="28" fill="#B9C8DC">Business Intelligence Developer</text></g></svg>
