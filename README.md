@@ -2,7 +2,7 @@
 
 **Data and AI Engineer | Business Intelligence Developer** in Nairobi, Kenya. I build data pipelines, warehouse models, dashboards and AI features that turn raw data into answers people can rely on.
 
-As a BI and Data Developer at Equity Group Holdings, I work on ETL pipelines, performance scorecards, and anti-money-laundering and regulatory reporting across several East and Central African markets. My degree is in actuarial science, and I moved into data engineering from AML analytics.
+I work in data engineering at Equity Group Holdings, building ETL pipelines, performance scorecards, and anti-money-laundering and regulatory reporting across several East and Central African markets. I moved from data analytics to data engineering, and my degree is in actuarial science.
 
 ## Featured project: [football-intelligence](https://github.com/WanyoikeNgugi/football-intelligence)
 
