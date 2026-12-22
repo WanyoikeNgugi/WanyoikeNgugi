@@ -1,6 +1,8 @@
-# James Ngugi
+![James Ngugi, Data and AI Engineer, Business Intelligence Developer](assets/header.svg)
 
-**Data and AI Engineer | Business Intelligence Developer** in Nairobi, Kenya. I build data pipelines, warehouse models, dashboards and AI features that turn raw data into answers people can rely on.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/james-ngugi-a236b5112) [![Email](https://img.shields.io/badge/Email-16283F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jamesngugi967@gmail.com)
+
+I build data pipelines, warehouse models, dashboards and AI features that turn raw data into answers people can rely on. Based in Nairobi, Kenya.
 
 I work in data engineering at Equity Group Holdings, building ETL pipelines, performance scorecards, and anti-money-laundering and regulatory reporting across several East and Central African markets. I moved from data analytics to data engineering, and my degree is in actuarial science.
 
@@ -8,14 +10,7 @@ I work in data engineering at Equity Group Holdings, building ETL pipelines, per
 
 A Fantasy Premier League data platform that runs itself after every finished gameweek.
 
-```mermaid
-flowchart LR
-    A[FPL API<br/>Understat<br/>10 seasons of history] --> B[(Postgres)]
-    B --> C[dbt<br/>staging to marts]
-    C --> D[Points predictor<br/>scikit-learn]
-    C --> E[FastAPI and Streamlit]
-    D --> E
-```
+![Sources load into Postgres, dbt models the data, a scikit-learn model predicts points, and FastAPI and Streamlit serve the results. Airflow schedules the pipeline.](assets/pipeline.svg)
 
 - **Orchestration:** Airflow runs extract, load, transform and predict.
 - **Modelling:** three dbt layers, with 30 schema tests on every build.
@@ -30,12 +25,15 @@ A crypto market lakehouse on my home server, combining live Binance trades with 
 
 ## Tools
 
-| | |
-| --- | --- |
-| **At work** | Oracle, PL/SQL, Oracle Data Integrator, Python, Power BI |
-| **In my projects** | PostgreSQL, dbt, Airflow, Docker, FastAPI, Streamlit, scikit-learn |
-| **Certifications** | CAMS (Certified Anti-Money Laundering Specialist), Microsoft Azure Data Fundamentals (DP-900) |
+**At work**
 
-## Contact
+![Oracle](https://img.shields.io/badge/Oracle-C74634?style=for-the-badge) ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-C74634?style=for-the-badge) ![Oracle Data Integrator](https://img.shields.io/badge/Oracle_Data_Integrator-C74634?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
 
-[LinkedIn](https://www.linkedin.com/in/james-ngugi-a236b5112) · [jamesngugi967@gmail.com](mailto:jamesngugi967@gmail.com)
+**In my projects**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+## Certifications
+
+- **CAMS:** Certified Anti-Money Laundering Specialist, ACAMS
+- **DP-900:** Microsoft Azure Data Fundamentals
