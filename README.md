@@ -1,10 +1,12 @@
 ![James Ngugi, Data and AI Engineer, Business Intelligence Developer](assets/header.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/james-ngugi-a236b5112) [![Email](https://img.shields.io/badge/Email-16283F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jamesngugi967@gmail.com)
+[![Projects](https://img.shields.io/badge/See_my_projects-1D6B4B?style=for-the-badge)](https://wanyoikengugi.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/james-ngugi-a236b5112) [![Email](https://img.shields.io/badge/Email-16283F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jamesngugi967@gmail.com)
 
 I build data pipelines, warehouse models, dashboards and AI features that turn raw data into answers people can rely on. Based in Nairobi, Kenya.
 
 I work in data engineering at Equity Group Holdings, building ETL pipelines, performance scorecards, and anti-money-laundering and regulatory reporting across several East and Central African markets. I moved from data analytics to data engineering, and my degree is in actuarial science.
+
+**I'm open to collaborating on data and AI projects.** [Email me](mailto:jamesngugi967@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/james-ngugi-a236b5112) with the problem you want to solve.
 
 ## Featured project: [football-intelligence](https://github.com/WanyoikeNgugi/football-intelligence)
 
@@ -13,11 +15,11 @@ A Fantasy Premier League data platform that runs itself after every finished gam
 ![Sources load into Postgres, dbt models the data, a scikit-learn model predicts points, and FastAPI and Streamlit serve the results. Airflow schedules the pipeline.](assets/pipeline.svg)
 
 - **Orchestration:** Airflow runs extract, load, transform and predict.
-- **Modelling:** three dbt layers, with 30 schema tests on every build.
+- **Modelling:** three dbt layers, with 32 tests on every build.
 - **Prediction:** 20% lower error than a rolling-average baseline on a held-out season.
 - **Plain-English questions:** Claude writes the SQL. It is checked against a table allowlist, then run by a read-only database role.
 
-[How it works](https://github.com/WanyoikeNgugi/football-intelligence/blob/HEAD/docs/architecture.md) · [Run it yourself](https://github.com/WanyoikeNgugi/football-intelligence/blob/HEAD/docs/running.md)
+[See it working](https://wanyoikengugi.github.io/football-intelligence/) · [Architecture](https://github.com/WanyoikeNgugi/football-intelligence/blob/HEAD/docs/architecture.md) · [Run it yourself](https://github.com/WanyoikeNgugi/football-intelligence/blob/HEAD/docs/running.md)
 
 ## Building now
 
